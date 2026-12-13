@@ -1,0 +1,41 @@
+#header {
+    text-align: center;
+    border: 2px dotted red;
+    padding: 0 0 150px 0;
+}
+
+.bgimg {
+    background-image: url("images/Nashik.jpg");
+    width: 0 0 600px 0;
+}
+
+.head-text1 {
+    background: purple;
+    margin: 20px 620px;
+}
+
+.head-text2{
+    background: purple;
+    margin: 20px 300px;    
+}
+
+#heading {
+    text-align: center;
+}
+
+.attraction-list {
+    margin: 75px 0 0 0 ;
+    display: flex;
+    justify-content: space-around;
+}
+
+.attraction {
+    border: 2px dotted red;
+    text-align: center;
+}
+
+.attraction-img {
+    width: 150px;
+    border-radius: 50%;
+}
+
