@@ -1,4 +1,7 @@
 #header {
+    display: block;
+    width: 100%;
+    margin: 10px auto;
     text-align: center;
     border: 2px dotted red;
     padding: 0 0 150px 0;
@@ -6,17 +9,22 @@
 
 .bgimg {
     background-image: url("images/Nashik.jpg");
-    width: 0 0 600px 0;
+    background-size: 100% 400px;
+    width: 100%;
+    height: 250px;
+    
 }
 
 .head-text1 {
+    text-align: center;
     background: purple;
-    margin: 20px 620px;
+    margin: 20px auto 30px auto;
 }
 
 .head-text2{
+    text-align: center;
     background: purple;
-    margin: 20px 300px;    
+    margin: 20px auto 30px auto;    
 }
 
 #heading {
