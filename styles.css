@@ -17,13 +17,15 @@
 
 .head-text1 {
     text-align: center;
-    background: purple;
+    background: rgb(117, 169, 227);
     margin: 20px auto 30px auto;
+    width: 200px;
+    height: 38px;
 }
 
 .head-text2{
     text-align: center;
-    background: purple;
+    background: rgb(117, 169, 227);
     margin: 20px auto 30px auto;    
 }
 
