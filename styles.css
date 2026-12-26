@@ -17,16 +17,19 @@
 
 .head-text1 {
     text-align: center;
-    background: rgb(117, 169, 227);
     margin: 20px auto 30px auto;
     width: 200px;
     height: 38px;
+    color: rgb(117, 169, 227);
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
 }
 
 .head-text2{
     text-align: center;
-    background: rgb(117, 169, 227);
-    margin: 20px auto 30px auto;    
+    margin: 20px auto 30px auto;
+    color: rgb(117, 169, 227);
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+    color: rgb(117, 169, 227);
 }
 
 #heading {
